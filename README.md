@@ -2,7 +2,7 @@
 
 ## About the Project
 
-The **Text Summarization System** is a Natural Language Processing (NLP) based project that automatically converts lengthy text into short, meaningful, and easy-to-understand summaries.
+The **Text Summarization System** is a Natural Language Processing (NLP) based project that automatically converts lengthy text into short, meaningful, and easy-to-understand summaries. 
 
 The system uses text preprocessing and summarization techniques to identify important information from large text documents while preserving the original context and key ideas.
 
