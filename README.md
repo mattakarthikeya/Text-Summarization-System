@@ -10,7 +10,7 @@ The system uses text preprocessing and summarization techniques to identify impo
 
 - **Text Input:** Accepts lengthy text as input.
 - **Text Preprocessing:** Processes and prepares text for summarization.
-- **Automatic Summarization:** Generates short and meaningful summaries.
+- **Automatic Summarization:** Generates short and meaningful summaries. 
 - **Key Information Extraction:** Identifies important points from the original text.
 - **Time Saving:** Helps users understand lengthy content quickly.
 
